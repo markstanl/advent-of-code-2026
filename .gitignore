@@ -1,0 +1,10 @@
+input.txt
+*/input.txt
+
+.idea/
+__pycache__/
+*.py[cod]
+.venv/
+.DS_Store
+
+.claude/*
