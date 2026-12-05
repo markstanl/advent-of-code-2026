@@ -31,7 +31,7 @@ def part1(text: str) -> int:
 
 
 def part2(text: str) -> int:
-    raise NotImplementedError
+    return part1(''.join(aoc.lines(text)))
 
 
 if __name__ == "__main__":
